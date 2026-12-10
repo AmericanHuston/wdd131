@@ -6,8 +6,49 @@ const db = [
         for a while now, and I hope people enjoy it. I plan to release this
         on my actual website for speech and debate kids.`,
         pfp: "airplane"
+    },
+    {
+        name: "Maya Patel",
+        hobbies: ["public forum debate", "reading", "photography"],
+        bio: `Hi, I'm Maya! I compete in Public Forum and love breaking down
+        complex policy arguments. Outside of tournaments, I'm usually out with
+        my camera or starting a new book.`,
+        pfp: "flower"
+    },
+    {
+        name: "Liam O'Connor",
+        hobbies: ["extemporaneous speaking", "cycling", "chess"],
+        bio: `Hey everyone, I'm Liam. I do US Extemp and keep up with current
+        events way too closely. When I need a break from prep, you can find me
+        on a long bike ride or playing blitz chess.`,
+        pfp: "bike"
+    },
+    {
+        name: "Sofia Alvarez",
+        hobbies: ["lincoln-douglas debate", "drawing", "baking"],
+        bio: `Hello! I'm Sofia, a Lincoln-Douglas debater who enjoys value
+        philosophies and tight rebuttals. At home I unwind by sketching or
+        testing out new sourdough and pastry recipes.`,
+        pfp: "flower"
+    },
+    {
+        name: "Devon Brooks",
+        hobbies: ["congressional debate", "running", "podcasts"],
+        bio: `What's up, I'm Devon. I spend most weekends drafting bills and
+        giving speeches in Congress. During the week I train for half-marathons
+        and listen to history and politics podcasts.`,
+        pfp: "airplane"
+    },
+    {
+        name: "Hannah Lindqvist",
+        hobbies: ["original oratory", "hiking", "guitar"],
+        bio: `Hi there! I'm Hannah, and I compete in Original Oratory. I love
+        writing stories that connect with people, and on weekends I hit local
+        trails or play acoustic guitar.`,
+        pfp: "bike"
     }
 ]
+
 
 const cardArea = document.querySelector('.card-area');
 const buttons = document.querySelectorAll('.view-button');

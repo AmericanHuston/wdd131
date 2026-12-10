@@ -143,6 +143,9 @@ footer .logo-img {
 }
 
 @media screen and (max-width: 400px) {
+    main {
+        justify-items: center;
+    }
     nav {
         flex-direction: column-reverse;
     }

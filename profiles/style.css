@@ -100,8 +100,8 @@ footer .logo-img {
 
 .card {
     border: 1px solid black;
-    min-width: 100px;
-    max-width: 350px;
+    min-width: 350px;
+    max-width: 40%;
     display: grid;
     grid-auto-flow: row;
     grid-template-columns: 1fr 1fr;
@@ -109,6 +109,7 @@ footer .logo-img {
     margin: 10px;
     align-items: center;
     justify-items: center;
+    flex-shrink: 1;
 }
 
 .card ul {
@@ -154,12 +155,17 @@ footer .logo-img {
     main {
         justify-items: center;
     }
+
     nav {
         flex-direction: column-reverse;
     }
 
     .logo-img {
         margin-right: 0;
+    }
+
+    .card {
+        min-width: 200px;
     }
 
     .card img {

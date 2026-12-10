@@ -81,6 +81,8 @@ footer {
     justify-content: center;
     align-items: center;
     margin: 20px;
+    flex-direction: row;
+    flex-wrap: wrap;
 }
 
 footer .logo-img {

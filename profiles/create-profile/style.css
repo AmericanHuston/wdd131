@@ -82,6 +82,8 @@ footer {
     justify-content: center;
     align-items: center;
     margin: 20px;
+    flex-direction: row;
+    flex-wrap: wrap;
 }
 
 footer .logo-img {
@@ -162,7 +164,7 @@ main {
 
 @media screen and (max-width: 400px) {
     main {
-        justify-items: center;
+        grid-template-columns: 1fr;
     }
 
     nav {

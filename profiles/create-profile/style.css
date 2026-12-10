@@ -160,13 +160,6 @@ main {
     justify-items: center;
 }
 
-.card-area {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: center;
-}
-
 @media screen and (max-width: 400px) {
     main {
         justify-items: center;

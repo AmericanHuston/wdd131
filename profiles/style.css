@@ -91,6 +91,13 @@ footer .logo-img {
 
 /* Stuff below this changes per-page mostly */
 
+.card-area {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
 .card {
     border: 1px solid black;
     min-width: 100px;

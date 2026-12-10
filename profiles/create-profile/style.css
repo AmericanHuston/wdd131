@@ -23,6 +23,7 @@
 }
 
 body {
+    text-decoration: none;
     font-family: var(--paragraph-font);
     display: flex;
     flex-direction: column;
@@ -140,6 +141,24 @@ footer .logo-img {
 #bio p {
     padding: 0 30px;
 }
+
+.creation-form {
+    justify-items: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: stretch;
+}
+
+main {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr;
+        justify-items: center;
+    }
 
 @media screen and (max-width: 400px) {
     main {

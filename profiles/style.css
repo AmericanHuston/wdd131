@@ -23,6 +23,7 @@
 }
 
 body {
+    text-decoration: none;
     font-family: var(--paragraph-font);
     display: flex;
     flex-direction: column;

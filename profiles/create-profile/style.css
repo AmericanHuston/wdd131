@@ -154,11 +154,11 @@ form {
 }
 
 main {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        grid-template-rows: 1fr;
-        justify-items: center;
-    }
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto 1fr;
+    justify-items: center;
+}
 
 @media screen and (max-width: 400px) {
     main {

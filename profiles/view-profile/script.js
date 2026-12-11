@@ -54,7 +54,7 @@ const profileArea = document.querySelector('main');
 const profileButton = document.querySelector('#profile-button');
 const myProfile = getCookie('info');
 if (myProfile != null){
-    db.push(JSON.parse(getCookie("info")));
+    db.push(JSON.parse(myProfile));
 }
 console.log(db);
 const profileData = db.find(user => user.name === profile);

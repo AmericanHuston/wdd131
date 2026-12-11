@@ -81,7 +81,8 @@ buttons.forEach(element => {
     element.addEventListener('click', (event) => {
         event.preventDefault();
         console.log("logging cookie");
-        document.cookie = `name=${element.closest('h2').textContent}; path=/`;
+        const name = element.closest('h2');
+        document.cookie = `name=${name.textContent}; path=/`;
         window.location.replace('/wdd131/profiles/view-profile/');
     });
 });

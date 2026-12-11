@@ -146,13 +146,28 @@ footer .logo-img {
 
 .creation-form {
     justify-items: center;
+    width: 100%;
+    max-width: 500px;
+    /* Adjust to your preferred desktop width */
+    padding: 0 15px;
+    /* Prevents touching screen edges on mobile */
+    box-sizing: border-box;
 }
 
 form {
     display: flex;
     flex-direction: column;
-    flex-wrap: nowrap;
     align-items: stretch;
+    width: 100%;
+}
+
+form input,
+form textarea,
+form select,
+form button {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
 }
 
 main {

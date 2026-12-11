@@ -52,7 +52,7 @@ const db = [
 const profile = getCookie("name");
 const profileArea = document.querySelector('main');
 const profileButton = document.querySelector('#profile-button');
-const profileData = db[profile];
+const profileData = db.find(user => user.name === profile);
 
 profileButton.addEventListener('click', (event) => {
     event.preventDefault();

@@ -31,3 +31,13 @@ form.addEventListener('input', (event) => {
                 </div>
                 <a href="#" class="view-button">View Profile</a>`;
 });
+
+form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const formData = new FormData(form);
+    const data = Object.fromEntries(formData.entries());
+
+    document.cookie = 'name=me';
+    document.cookie = `info=${JSON.stringify(data)}`;
+    window.location.href = '/wdd131/profiles/view-profile/';
+})

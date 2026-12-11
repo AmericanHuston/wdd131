@@ -17,7 +17,7 @@ const pfp = document.querySelector('select').value;
 form.addEventListener('input', (event) => {
     const formData = new FormData(form);
     const data = Object.fromEntries(formData.entries());
-    card.innerHTML = `<img id="card-img" src="/wdd131/profiles/images/profile-images/${pfp}.png" alt="">
+    card.innerHTML = `<img id="card-img" src="/wdd131/profiles/images/profile-images/${data['pfp']}.png" alt="">
                 <div id="name">
                     <h2>${data['name-f']}</h2>
                     <ul>

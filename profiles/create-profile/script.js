@@ -12,11 +12,12 @@ profileButton.addEventListener('click', (event) => {
 
 const card = document.querySelector('.card');
 const form = document.querySelector('form');
+const pfp = document.querySelector('select').value();
 
 form.addEventListener('input', (event) => {
     const formData = new FormData(form);
     const data = Object.fromEntries(formData.entries());
-    card.innerHTML = `<img id="card-img" src="/wdd131/profiles/images/profile-images/airplane.png" alt="">
+    card.innerHTML = `<img id="card-img" src="/wdd131/profiles/images/profile-images/${pfp}.png" alt="">
                 <div id="name">
                     <h2>${data['name-f']}</h2>
                     <ul>
@@ -43,7 +44,8 @@ form.addEventListener('submit', (event) => {
             data['hobby-2-f'],
             data['hobby-3-f']
         ],
-        bio: data['bio-f']
+        bio: data['bio-f'],
+        pfp: pfp
     };
 
     document.cookie = 'name=me; path=/';

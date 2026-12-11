@@ -51,7 +51,11 @@ const db = [
 
 
 const cardArea = document.querySelector('.card-area');
-db.push(JSON.parse(getCookie("info")));
+const myProfile = getCookie('info');
+if (myProfile != null) {
+    db.push(JSON.parse(getCookie("info")));
+}
+console.log(db);
 
 db.forEach(element => {
     cardArea.innerHTML += `<div class="card">

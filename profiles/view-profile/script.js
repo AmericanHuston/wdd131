@@ -52,7 +52,11 @@ const db = [
 const profile = getCookie("name");
 const profileArea = document.querySelector('main');
 const profileButton = document.querySelector('#profile-button');
-db.push(JSON.parse(getCookie("info")));
+const myProfile = getCookie('info');
+if (myProfile != null){
+    db.push(JSON.parse(getCookie("info")));
+}
+console.log(db);
 const profileData = db.find(user => user.name === profile);
 
 profileButton.addEventListener('click', (event) => {

@@ -158,6 +158,10 @@ footer .logo-img {
         justify-items: center;
     }
 
+    body {
+        text-align: center;
+    }
+
     nav {
         flex-direction: column-reverse;
     }

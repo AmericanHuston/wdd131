@@ -64,7 +64,7 @@ profileButton.addEventListener('click', (event) => {
     window.location.href = event.currentTarget.href;
 });
 
-profileArea.textContent = `<h1 id="name">${profileData.name}'s Profile</h1>
+profileArea.innerHTML = `<h1 id="name">${profileData.name}'s Profile</h1>
         <div id="hero">
             <img id="pfp" src="/wdd131/images/profile-images/${profileData.pfp}" alt="Profile Picture">
             <div id="info">

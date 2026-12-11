@@ -35,9 +35,18 @@ form.addEventListener('submit', (event) => {
     event.preventDefault();
     const formData = new FormData(form);
     const data = Object.fromEntries(formData.entries());
+    const renamedKeys = {
+        name: data['name-f'],
+        hobbies: [
+            data['hobby-1-f'],
+            data['hobby-2-f'],
+            data['hobby-3-f']
+        ],
+        bio: data['bio-f']
+    };
 
     document.cookie = 'name=me; path=/';
-    document.cookie = `info=${JSON.stringify(data)}; path=/`;
+    document.cookie = `info=${JSON.stringify(renamedKeys)}; path=/`;
     window.location.href = '/wdd131/profiles/view-profile/';
 })
 

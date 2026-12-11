@@ -12,7 +12,7 @@ profileButton.addEventListener('click', (event) => {
 
 const card = document.querySelector('.card');
 const form = document.querySelector('form');
-const pfp = document.querySelector('select').value();
+const pfp = document.querySelector('select').value;
 
 form.addEventListener('input', (event) => {
     const formData = new FormData(form);

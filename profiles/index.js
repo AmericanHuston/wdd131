@@ -77,5 +77,6 @@ buttons.forEach(element => {
         event.preventDefault();
         console.log("logging cookie");
         document.cookie = `name=${element.closest('h2').textContent}; path=/`;
+        window.location.replace('/wdd131/profiles/view-profile/');
     });
 });

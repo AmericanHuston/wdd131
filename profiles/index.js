@@ -77,7 +77,7 @@ buttons.forEach(element => {
     element.addEventListener('click', (event) => {
         event.preventDefault();
         const card = element.parentElement;
-        const name = card.closest('h2');
+        const name = card.querySelector('h2');
         document.cookie = `name=${name.textContent}; path=/`;
         window.location.replace('/wdd131/profiles/view-profile/');
     });

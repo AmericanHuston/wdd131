@@ -74,6 +74,7 @@ db.forEach(element => {
 
 buttons.forEach(element => {
     element.addEventListener('click', (event) => {
+        event.preventDefault();
         document.cookie = `name=${element.closest('h2').textContent}; path=/`;
     });
 });

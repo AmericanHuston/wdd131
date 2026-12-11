@@ -98,7 +98,22 @@ footer .logo-img {
     max-width: 50%;
 }
 
+h2, p {
+    margin-left: 10px;
+}
+
+#hero {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
 @media screen and (max-width: 400px) {
+    h2, p {
+        margin-left: 0;
+        margin: 10px;
+    }
     main {
         justify-items: center;
     }

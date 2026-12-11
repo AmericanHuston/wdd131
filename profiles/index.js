@@ -52,6 +52,7 @@ const db = [
 
 const cardArea = document.querySelector('.card-area');
 const myProfile = getCookie('info');
+console.log(myProfile);
 if (myProfile != null) {
     db.push(JSON.parse(myProfile));
 }

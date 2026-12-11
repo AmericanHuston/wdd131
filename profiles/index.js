@@ -51,7 +51,6 @@ const db = [
 
 
 const cardArea = document.querySelector('.card-area');
-const buttons = document.querySelectorAll('.view-button');
 
 db.forEach(element => {
     cardArea.innerHTML += `<div class="card">
@@ -71,6 +70,8 @@ db.forEach(element => {
                 <a href="/wdd131/view-profile/" class="view-button">View Profile</a>
             </div>`
 });
+
+const buttons = document.querySelectorAll('.view-button');
 
 buttons.forEach(element => {
     console.log(element);

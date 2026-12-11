@@ -37,7 +37,7 @@ form.addEventListener('submit', (event) => {
     const data = Object.fromEntries(formData.entries());
 
     document.cookie = 'name=me; path=/';
-    document.cookie = `info=${JSON.stringify(data)}`;
+    document.cookie = `info=${JSON.stringify(data)}; path=/`;
     window.location.href = '/wdd131/profiles/view-profile/';
 })
 

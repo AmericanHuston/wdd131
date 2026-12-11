@@ -62,7 +62,7 @@ const userInfo = JSON.parse(getCookie('info'));
 
 profileButton.addEventListener('click', (event) => {
     event.preventDefault();
-    if (userInfo.name == null) {
+    if (userInfo == null) {
         window.location.href = '/wdd131/profiles/create-profile/';
     } else {
         window.location.href = event.currentTarget.href;

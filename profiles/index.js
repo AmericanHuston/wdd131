@@ -74,13 +74,8 @@ db.forEach(element => {
 const buttons = document.querySelectorAll('.view-button');
 
 buttons.forEach(element => {
-    console.log(element);
-});
-
-buttons.forEach(element => {
     element.addEventListener('click', (event) => {
         event.preventDefault();
-        console.log("logging cookie");
         const card = element.parentElement;
         const name = card.closest('h2');
         document.cookie = `name=${name.textContent}; path=/`;

@@ -5,8 +5,9 @@ profileButton.addEventListener('click', (event) => {
     const isProfileMe = getCookie('name');
     if (isProfileMe == null) {
         window.location.href = '/wdd131/profiles/create-profile/';
+    }else{
+        window.location.href = event.currentTarget.href;
     }
-    window.location.href = event.currentTarget.href;
 });
 
 const card = document.querySelector('.card');

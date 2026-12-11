@@ -78,10 +78,10 @@ profileButton.addEventListener('click', (event) => {
     event.preventDefault();
     const isProfileMe = getCookie('me');
     if (isProfileMe == null){
-        document.location.replace('/wdd131/profiles/create-profile/');
+        window.location.href = '/wdd131/profiles/create-profile/';
     }
     document.cookie(`name=${me}`);
-    document.location.replace(event.currentTarget.href);
+    window.location.href = event.currentTarget.href;
 });
 
 buttons.forEach(element => {
@@ -90,7 +90,7 @@ buttons.forEach(element => {
         const card = element.parentElement;
         const name = card.querySelector('h2');
         document.cookie = `name=${name.textContent}; path=/`;
-        window.location.replace('/wdd131/profiles/view-profile/');
+        window.location.href = '/wdd131/profiles/view-profile/';
     });
 });
 

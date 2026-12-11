@@ -47,7 +47,7 @@ form.addEventListener('submit', (event) => {
         pfp: data['pfp']
     };
 
-    document.cookie = 'name=me; path=/';
+    document.cookie = `name=${data['name-f']}; path=/`;
     document.cookie = `info=${JSON.stringify(renamedKeys)}; path=/`;
     window.location.href = '/wdd131/profiles/view-profile/';
 })

@@ -53,10 +53,6 @@ const db = [
 const cardArea = document.querySelector('.card-area');
 const buttons = document.querySelectorAll('.view-button');
 
-buttons.forEach((element) => {
-    console.log(element);
-});
-
 db.forEach(element => {
     cardArea.innerHTML += `<div class="card">
                 <img id="card-img" src="/wdd131/profiles/images/profile-images/${element.pfp}.png" alt="">
@@ -74,6 +70,10 @@ db.forEach(element => {
                 </div>
                 <a href="/wdd131/view-profile/" class="view-button">View Profile</a>
             </div>`
+});
+
+buttons.forEach((element) => {
+    console.log(element);
 });
 
 buttons.forEach((element) => {

@@ -53,7 +53,7 @@ const db = [
 const cardArea = document.querySelector('.card-area');
 const buttons = document.querySelectorAll('.view-button');
 
-buttons.forEach(element => {
+buttons.forEach((element) => {
     console.log(element);
 });
 
@@ -76,7 +76,7 @@ db.forEach(element => {
             </div>`
 });
 
-buttons.forEach(element => {
+buttons.forEach((element) => {
     element.addEventListener('click', (event) => {
         event.preventDefault();
         console.log("logging cookie");

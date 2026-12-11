@@ -156,10 +156,11 @@ form {
 }
 
 main {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: auto 1fr;
+    display: flex;
     justify-items: center;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
 }
 
 @media screen and (max-width: 400px) {

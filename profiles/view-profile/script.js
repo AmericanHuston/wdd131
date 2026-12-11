@@ -52,15 +52,15 @@ const db = [
 const profile = getCookie("name");
 const profileArea = document.querySelector('main');
 const profileButton = document.querySelector('#profile-button');
+db.push(JSON.parse(getCookie("info")));
 const profileData = db.find(user => user.name === profile);
 
 profileButton.addEventListener('click', (event) => {
     event.preventDefault();
-    const isProfileMe = getCookie('me');
+    const isProfileMe = getCookie('name');
     if (isProfileMe == null) {
         window.location.href = '/wdd131/profiles/create-profile/';
     }
-    document.cookie(`name=${me}`);
     window.location.href = event.currentTarget.href;
 });
 

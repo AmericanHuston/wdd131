@@ -84,7 +84,6 @@ profileButton.addEventListener('click', (event) => {
     if (userInfo == null) {
         window.location.href = '/wdd131/profiles/create-profile/';
     } else {
-        document.cookie = `name=${userInfo.name}; path=/`;
         window.location.href = event.currentTarget.href;
     }
 });

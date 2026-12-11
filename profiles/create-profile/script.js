@@ -1,9 +1,9 @@
 const profileButton = document.querySelector('#profile-button');
+const userInfo = JSON.parse(getCookie('info'));
 
 profileButton.addEventListener('click', (event) => {
     event.preventDefault();
-    const isProfileMe = getCookie('name');
-    if (isProfileMe == null) {
+    if (userInfo.name == null) {
         window.location.href = '/wdd131/profiles/create-profile/';
     }else{
         window.location.href = event.currentTarget.href;

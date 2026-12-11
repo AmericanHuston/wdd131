@@ -53,20 +53,20 @@ const profile = getCookie("name");
 const profileArea = document.querySelector('main');
 const profileButton = document.querySelector('#profile-button');
 const myProfile = getCookie('info');
-console.log(myProfile);
 if (myProfile != null){
     db.push(JSON.parse(myProfile));
 }
-console.log(db);
+
 const profileData = db.find(user => user.name === profile);
+const userInfo = JSON.parse(getCookie('info'));
 
 profileButton.addEventListener('click', (event) => {
     event.preventDefault();
-    const isProfileMe = getCookie('name');
-    if (isProfileMe == null) {
+    if (userInfo.name == null) {
         window.location.href = '/wdd131/profiles/create-profile/';
+    } else {
+        window.location.href = event.currentTarget.href;
     }
-    window.location.href = event.currentTarget.href;
 });
 
 profileArea.innerHTML = `<h1 id="name">${profileData.name}'s Profile</h1>

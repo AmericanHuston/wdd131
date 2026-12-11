@@ -52,11 +52,9 @@ const db = [
 
 const cardArea = document.querySelector('.card-area');
 const myProfile = getCookie('info');
-console.log(myProfile);
 if (myProfile != null) {
     db.push(JSON.parse(myProfile));
 }
-console.log(db);
 
 db.forEach(element => {
     cardArea.innerHTML += `<div class="card">
@@ -79,13 +77,13 @@ db.forEach(element => {
 
 const buttons = document.querySelectorAll('.view-button');
 const profileButton = document.querySelector('#profile-button');
+const userInfo = JSON.parse(getCookie('info'));
 
 profileButton.addEventListener('click', (event) => {
     event.preventDefault();
-    const isProfileMe = getCookie('name');
-    if (isProfileMe == null){
+    if (userInfo.name == null) {
         window.location.href = '/wdd131/profiles/create-profile/';
-    }else{
+    } else {
         window.location.href = event.currentTarget.href;
     }
 });

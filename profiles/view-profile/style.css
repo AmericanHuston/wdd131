@@ -1,3 +1,5 @@
+/* Stuff from here till the next comment stays the same */
+
 @import url("https://fonts.googleapis.com/css?family=IM+Fell+French+Canon+SC|Lato");
 
 :root {
@@ -5,8 +7,10 @@
     --secondary-color: #664FE8;
     --accent1-color: #A31231;
     --accent2-color: white;
+
     --heading-font: "Buda", Arial, Tahoma;
     --paragraph-font: Inter, Helvetica, sans-serif;
+
     --headline-color-on-white: var(--primary-color);
     --headline-color-on-color: white;
     --paragraph-color-on-white: var(--primary-color);
@@ -18,17 +22,14 @@
     --nav-hover-background-color: var(--primary-color);
 }
 
-* {
-    box-sizing: border-box;
-}
-
 body {
-    min-height: 100dvh;
-    max-width: 1200px;
-    margin: 0 auto;
+    text-decoration: none;
+    font-family: var(--paragraph-font);
     display: flex;
     flex-direction: column;
-    font-family: var(--paragraph-font);
+    max-width: 1200px;
+    min-height: 100dvh;
+    margin: 0 auto;
     font-size: 18px;
 }
 
@@ -37,59 +38,52 @@ h2 {
     font-family: var(--heading-font);
 }
 
-h1 {
-    text-align: center;
+main {
+    flex: 1;
 }
 
-h2,
-p {
-    margin: 10px;
+nav {
+    background-color: var(--secondary-color);
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: row-reverse;
+    gap: 10px;
+    align-items: center;
 }
 
 a {
     text-decoration: none;
 }
 
-main {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-}
-
-nav {
-    background-color: var(--secondary-color);
-    display: flex;
-    flex-direction: column-reverse;
-    align-items: stretch;
-    gap: 10px;
-    padding: 10px;
-}
-
 .logo-img {
-    align-self: center;
-    margin: 0;
+    margin-right: auto;
+    margin-left: 10px;
+    background-color: white;
     padding: 5px;
     border-radius: 100%;
-    background-color: white;
+}
+
+h1 {
+    text-align: center;
 }
 
 .nav-button {
-    min-height: 50px;
-    margin: 0;
-    padding: 5px;
-    border-radius: 10px;
     background-color: var(--primary-color);
+    height: 50px;
     display: flex;
     align-items: center;
-    justify-content: center;
+    margin: 5px;
+    padding: 5px;
+    border-radius: 10px;
 }
 
 footer {
-    margin: 20px;
     display: flex;
-    flex-direction: column;
-    align-items: center;
     justify-content: center;
+    align-items: center;
+    margin: 20px;
+    flex-direction: row;
+    flex-wrap: wrap;
 }
 
 footer .logo-img {
@@ -98,53 +92,41 @@ footer .logo-img {
     width: auto;
 }
 
+/* Stuff below this changes per-page mostly */
+
 #pfp {
-    width: 100%;
-    max-width: 100%;
+    max-width: 50%;
+}
+
+h2, p {
+    margin-left: 10px;
 }
 
 #hero {
     display: flex;
-    flex-direction: column;
-    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
     justify-content: space-around;
 }
 
-@media (min-width: 401px) {
+@media screen and (max-width: 400px) {
+    h2, p {
+        margin-left: 0;
+        margin: 10px;
+    }
+    main {
+        justify-items: center;
+    }
+
     nav {
-        flex-direction: row-reverse;
-        align-items: center;
-        padding: 0;
+        flex-direction: column-reverse;
     }
 
     .logo-img {
-        align-self: auto;
-        margin-right: auto;
-        margin-left: 10px;
-    }
-
-    .nav-button {
-        margin: 5px;
-    }
-
-    footer {
-        flex-direction: row;
-        flex-wrap: wrap;
-    }
-
-    h2,
-    p {
-        margin-left: 10px;
-        margin-right: 10px;
-    }
-
-    #hero {
-        flex-direction: row;
-        flex-wrap: wrap;
+        margin-right: 0;
     }
 
     #pfp {
-        width: 50%;
-        max-width: 50%;
+        max-width: 100%;
     }
 }

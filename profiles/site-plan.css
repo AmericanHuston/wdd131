@@ -35,7 +35,7 @@ Fonts are separated by a | */
 body {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 1em;
+    padding: 4em;
     font-size: 18px;
 }
 
@@ -85,6 +85,7 @@ p {
 
 .colors {
     width: 100%;
+    min-width: 350px;
     margin: 30px auto;
     text-align: center;
 }
@@ -129,7 +130,6 @@ nav {
 nav {
     list-style-type: none;
     display: flex;
-    flex-direction: column;
 }
 
 nav a {
@@ -150,10 +150,16 @@ nav a:hover {
 }
 
 .sitemap {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
+    display: grid;
     justify-content: center;
+
+    grid-template-columns: repeat(6, 15%);
+    grid-template-rows: 3em 1.5em 1.5em 3em;
+    grid-template-areas:
+        ". . home home . ."
+        ". . . top . ."
+        ". left left right right ."
+        "page2 page2 . . page3 page3";
 }
 
 .sitemap>div {
@@ -193,25 +199,4 @@ nav a:hover {
     grid-area: right;
     border-top: 1px solid;
     border-right: 1px solid;
-}
-
-@media (min-width: 600px) {
-    body {
-        padding: 4em;
-    }
-
-    nav {
-        flex-direction: row;
-    }
-
-    .sitemap {
-        display: grid;
-        grid-template-columns: repeat(6, 15%);
-        grid-template-rows: 3em 1.5em 1.5em 3em;
-        grid-template-areas:
-            ". . home home . ."
-            ". . . top . ."
-            ". left left right right ."
-            "page2 page2 . . page3 page3";
-    }
 }

@@ -1,3 +1,5 @@
+/* Stuff from here till the next comment stays the same */
+
 @import url("https://fonts.googleapis.com/css?family=IM+Fell+French+Canon+SC|Lato");
 
 :root {
@@ -5,8 +7,10 @@
     --secondary-color: #664FE8;
     --accent1-color: #A31231;
     --accent2-color: white;
+
     --heading-font: "Buda", Arial, Tahoma;
     --paragraph-font: Inter, Helvetica, sans-serif;
+
     --headline-color-on-white: var(--primary-color);
     --headline-color-on-color: white;
     --paragraph-color-on-white: var(--primary-color);
@@ -18,32 +22,19 @@
     --nav-hover-background-color: var(--primary-color);
 }
 
-* {
-    box-sizing: border-box;
-}
-
 body {
-    min-height: 100dvh;
-    max-width: 1200px;
-    margin: 0 auto;
+    text-decoration: none;
+    font-family: var(--paragraph-font);
     display: flex;
     flex-direction: column;
-    font-family: var(--paragraph-font);
+    max-width: 1200px;
+    min-height: 100dvh;
+    margin: 0 auto;
     font-size: 18px;
-    text-align: center;
 }
 
-h1,
-h2 {
+h1, h2 {
     font-family: var(--heading-font);
-}
-
-h1 {
-    text-align: center;
-}
-
-a {
-    text-decoration: none;
 }
 
 main {
@@ -53,37 +44,45 @@ main {
 nav {
     background-color: var(--secondary-color);
     display: flex;
-    flex-direction: column-reverse;
-    align-items: stretch;
+    justify-content: flex-start;
+    flex-direction: row-reverse;
     gap: 10px;
-    padding: 10px;
+    align-items: center;
+}
+
+a {
+    text-decoration: none;
 }
 
 .logo-img {
-    align-self: center;
-    margin: 0;
+    margin-right: auto;
+    margin-left: 10px;
+    background-color: white;
     padding: 5px;
     border-radius: 100%;
-    background-color: white;
+}
+
+h1 {
+    text-align: center;
 }
 
 .nav-button {
-    min-height: 50px;
-    margin: 0;
-    padding: 5px;
-    border-radius: 10px;
     background-color: var(--primary-color);
+    height: 50px;
     display: flex;
     align-items: center;
-    justify-content: center;
+    margin: 5px;
+    padding: 5px;
+    border-radius: 10px;
 }
 
 footer {
-    margin: 20px;
     display: flex;
-    flex-direction: column;
-    align-items: center;
     justify-content: center;
+    align-items: center;
+    margin: 20px;
+    flex-direction: row;
+    flex-wrap: wrap;
 }
 
 footer .logo-img {
@@ -92,124 +91,105 @@ footer .logo-img {
     width: auto;
 }
 
+/* Stuff below this changes per-page mostly */
+
 .card-area {
     display: flex;
-    flex-direction: column;
-    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
 }
 
 .card {
-    width: calc(100% - 20px);
-    max-width: 350px;
-    margin: 10px;
     border: 1px solid black;
+    min-width: 350px;
+    max-width: 40%;
     display: grid;
-    grid-template-columns: 1fr 1fr;
     grid-auto-flow: row;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto auto;
+    margin: 10px;
     align-items: center;
     justify-items: center;
+    flex-shrink: 1;
 }
 
 .card ul {
-    margin-right: 20px;
+    margin-right: 50px;
 }
 
 .card img {
-    width: 100%;
     max-width: 100%;
     max-height: 150px;
     height: auto;
-    margin-top: 10px;
-    grid-column: 1 / 3;
-    grid-row: 1;
     object-fit: cover;
     object-position: center;
+    margin-top: 10px;
 }
 
 .view-button {
     min-width: 80%;
-    margin: 0 auto 5px;
+    background-color: var(--headline-color-on-white);
+    grid-row: 3;
+    grid-column: 1/3;
+    margin: auto;
     padding: 15px;
     border-radius: 20px;
-    background-color: var(--headline-color-on-white);
-    grid-column: 1 / 3;
-    grid-row: 4;
     text-align: center;
+    margin-bottom: 5px;
 }
 
 #bio {
     width: 100%;
-    grid-column: 1 / 3;
-    grid-row: 3;
     text-align: left;
+    grid-column: 1/3;
 }
 
-#bio h2,
+#bio h2 {
+    padding: 0 30px;
+}
+
 #bio p {
     padding: 0 30px;
 }
 
-#name {
-    grid-column: 1 / 3;
-}
+@media screen and (max-width: 400px) {
+    main {
+        justify-items: center;
+    }
 
-@media (min-width: 401px) {
     body {
-        text-align: left;
+        text-align: center;
     }
 
     nav {
-        flex-direction: row-reverse;
-        align-items: center;
-        padding: 0;
+        flex-direction: column-reverse;
     }
 
     .logo-img {
-        align-self: auto;
-        margin-right: auto;
-        margin-left: 10px;
-    }
-
-    .nav-button {
-        margin: 5px;
-    }
-
-    footer {
-        flex-direction: row;
-        flex-wrap: wrap;
-    }
-
-    .card-area {
-        flex-direction: row;
-        flex-wrap: wrap;
-        justify-content: center;
-        align-items: stretch;
-    }
-
-    .card {
-        max-width: 40%;
-        flex-shrink: 1;
+        margin-right: 0;
     }
 
     .card img {
-        grid-row: auto;
-        grid-column: auto;
+        grid-row: 1;
+        grid-column: 1/3;
     }
 
-    #bio,
-    .view-button {
-        grid-column: 1 / 3;
+    .card {
+        width: auto;
+        max-width: 80%;
+        min-width: auto;
     }
 
     #bio {
-        grid-row: auto;
+        grid-row: 3;
     }
 
     #name {
-        grid-column: auto;
+        grid-column: 1/3;
     }
 
     .view-button {
-        grid-row: 3;
+        grid-row: 4;
     }
 }

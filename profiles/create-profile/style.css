@@ -1,5 +1,3 @@
-/* Stuff from here till the next comment stays the same */
-
 @import url("https://fonts.googleapis.com/css?family=IM+Fell+French+Canon+SC|Lato");
 
 :root {
@@ -7,10 +5,8 @@
     --secondary-color: #664FE8;
     --accent1-color: #A31231;
     --accent2-color: white;
-
     --heading-font: "Buda", Arial, Tahoma;
     --paragraph-font: Inter, Helvetica, sans-serif;
-
     --headline-color-on-white: var(--primary-color);
     --headline-color-on-color: white;
     --paragraph-color-on-white: var(--primary-color);
@@ -22,15 +18,19 @@
     --nav-hover-background-color: var(--primary-color);
 }
 
+* {
+    box-sizing: border-box;
+}
+
 body {
-    text-decoration: none;
-    font-family: var(--paragraph-font);
+    min-height: 100dvh;
+    max-width: 1200px;
+    margin: 0 auto;
     display: flex;
     flex-direction: column;
-    max-width: 1200px;
-    min-height: 100dvh;
-    margin: 0 auto;
+    font-family: var(--paragraph-font);
     font-size: 18px;
+    text-align: center;
 }
 
 h1,
@@ -38,52 +38,57 @@ h2 {
     font-family: var(--heading-font);
 }
 
-main {
-    flex: 1;
-}
-
-nav {
-    background-color: var(--secondary-color);
-    display: flex;
-    justify-content: flex-start;
-    flex-direction: row-reverse;
-    gap: 10px;
-    align-items: center;
+h1 {
+    text-align: center;
 }
 
 a {
     text-decoration: none;
 }
 
-.logo-img {
-    margin-right: auto;
-    margin-left: 10px;
-    background-color: white;
-    padding: 5px;
-    border-radius: 100%;
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
 }
 
-h1 {
-    text-align: center;
+nav {
+    background-color: var(--secondary-color);
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: stretch;
+    gap: 10px;
+    padding: 10px;
+}
+
+.logo-img {
+    align-self: center;
+    margin: 0;
+    padding: 5px;
+    border-radius: 100%;
+    background-color: white;
 }
 
 .nav-button {
-    background-color: var(--primary-color);
-    height: 50px;
-    display: flex;
-    align-items: center;
-    margin: 5px;
+    min-height: 50px;
+    margin: 0;
     padding: 5px;
     border-radius: 10px;
+    background-color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 footer {
-    display: flex;
-    justify-content: center;
-    align-items: center;
     margin: 20px;
-    flex-direction: row;
-    flex-wrap: wrap;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
 
 footer .logo-img {
@@ -93,72 +98,71 @@ footer .logo-img {
 }
 
 .card {
-    border: 1px solid black;
-    min-width: 100px;
+    width: calc(100% - 20px);
     max-width: 350px;
-    display: grid;
-    grid-auto-flow: row;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: auto auto auto;
     margin: 10px;
+    border: 1px solid black;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-auto-flow: row;
     align-items: center;
     justify-items: center;
 }
 
 .card ul {
-    margin-right: 50px;
+    margin-right: 20px;
 }
 
 .card img {
+    width: 100%;
     max-width: 100%;
     max-height: 150px;
     height: auto;
+    margin-top: 10px;
+    grid-column: 1 / 3;
+    grid-row: 1;
     object-fit: cover;
     object-position: center;
-    margin-top: 10px;
 }
 
 .view-button {
     min-width: 80%;
-    background-color: var(--headline-color-on-white);
-    grid-row: 3;
-    grid-column: 1/3;
-    margin: auto;
+    margin: 0 auto 5px;
     padding: 15px;
     border-radius: 20px;
+    background-color: var(--headline-color-on-white);
+    grid-column: 1 / 3;
+    grid-row: 4;
     text-align: center;
-    margin-bottom: 5px;
 }
 
 #bio {
     width: 100%;
+    grid-column: 1 / 3;
+    grid-row: 3;
     text-align: left;
-    grid-column: 1/3;
 }
 
-#bio h2 {
-    padding: 0 30px;
-}
-
+#bio h2,
 #bio p {
     padding: 0 30px;
 }
 
+#name {
+    grid-column: 1 / 3;
+}
+
 .creation-form {
-    justify-items: center;
     width: 100%;
     max-width: 500px;
-    /* Adjust to your preferred desktop width */
     padding: 0 15px;
-    /* Prevents touching screen edges on mobile */
-    box-sizing: border-box;
 }
 
 form {
+    width: 100%;
     display: flex;
     flex-direction: column;
     align-items: stretch;
-    width: 100%;
 }
 
 form input,
@@ -167,44 +171,64 @@ form select,
 form button {
     width: 100%;
     max-width: 100%;
-    box-sizing: border-box;
 }
 
-main {
-    display: flex;
-    justify-items: center;
-    align-items: center;
-    justify-content: space-around;
-    flex-wrap: wrap;
-}
-
-@media screen and (max-width: 400px) {
-    main {
-        grid-template-columns: 1fr;
+@media (min-width: 401px) {
+    body {
+        text-align: left;
     }
 
     nav {
-        flex-direction: column-reverse;
+        flex-direction: row-reverse;
+        align-items: center;
+        padding: 0;
     }
 
     .logo-img {
-        margin-right: 0;
+        align-self: auto;
+        margin-right: auto;
+        margin-left: 10px;
+    }
+
+    .nav-button {
+        margin: 5px;
+    }
+
+    footer {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    main {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    .card {
+        min-width: 100px;
     }
 
     .card img {
-        grid-row: 1;
-        grid-column: 1/3;
+        grid-row: auto;
+        grid-column: auto;
+    }
+
+    #bio,
+    .view-button {
+        grid-column: 1 / 3;
     }
 
     #bio {
-        grid-row: 3;
+        grid-row: auto;
     }
 
     #name {
-        grid-column: 1/3;
+        grid-column: auto;
     }
 
     .view-button {
-        grid-row: 4;
+        grid-row: 3;
     }
 }

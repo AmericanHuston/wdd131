@@ -81,7 +81,7 @@ buttons.forEach(element => {
     element.addEventListener('click', (event) => {
         event.preventDefault();
         console.log("logging cookie");
-        const card = element.closest('.card');
+        const card = element.parentElement;
         const name = card.closest('h2');
         document.cookie = `name=${name.textContent}; path=/`;
         window.location.replace('/wdd131/profiles/view-profile/');

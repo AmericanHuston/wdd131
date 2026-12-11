@@ -12,7 +12,6 @@ profileButton.addEventListener('click', (event) => {
 
 const card = document.querySelector('.card');
 const form = document.querySelector('form');
-const pfp = document.querySelector('select').value;
 
 form.addEventListener('input', (event) => {
     const formData = new FormData(form);
@@ -45,7 +44,7 @@ form.addEventListener('submit', (event) => {
             data['hobby-3-f']
         ],
         bio: data['bio-f'],
-        pfp: pfp
+        pfp: data['pfp']
     };
 
     document.cookie = 'name=me; path=/';

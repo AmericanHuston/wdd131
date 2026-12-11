@@ -66,7 +66,7 @@ profileButton.addEventListener('click', (event) => {
 
 profileArea.innerHTML = `<h1 id="name">${profileData.name}'s Profile</h1>
         <div id="hero">
-            <img id="pfp" src="/wdd131/profiles/images/profile-images/${profileData.pfp}" alt="Profile Picture">
+            <img id="pfp" src="/wdd131/profiles/images/profile-images/${profileData.pfp}.png" alt="Profile Picture">
             <div id="info">
                 <h2>Hobbies!</h2>
                 <ul>

@@ -53,6 +53,7 @@ const profile = getCookie("name");
 const profileArea = document.querySelector('main');
 const profileButton = document.querySelector('#profile-button');
 const myProfile = getCookie('info');
+console.log(myProfile);
 if (myProfile != null){
     db.push(JSON.parse(myProfile));
 }
